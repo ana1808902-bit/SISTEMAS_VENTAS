@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Registro de Ventas </title>
+    <link rel="stylesheet" href="CSS/estilos.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <h2> REGISTRAR VENTA </h2>
+
+    <form id="formVenta">
+
+        <label>Cliente:</label><br>
+        <select id="cliente"></select><br><br>
+
+        <label>Producto:</label><br>
+        <select id="producto"></select> <br><br>
+
+        <label> Cantidad:</label><br>
+        <input type="number" id="cantidad"><br><br>
+
+        <label>Precio:</label><br>
+        <input type="number" id="precio"><br><br>
+
+        <label>Total</label><br>
+        <input type="number" id="total" readonly><br><br>
+
+        <button type="submit">Registrar Venta</button>
+
+    </form>
+
+    <h2>Lista de Ventas</h2>
+
+    <table border="1">
+        <thead>
+            <tr>
+                <th> Cliente </th>
+                <th> Producto </th>
+                <th> Cantidad </th>
+                <th> Total </th>
+                <th> Acciones </th>
+            </tr>
+        </thead>
+
+        <tbody id="tablaVentas">
+
+        </tbody>
+
+    </table>
+
+    <br>
+
+    <a href="index.html">Volver al menú</a>
+    <script src="JS/ventas.js"></script>
+
+
+</body>
+
+</html>

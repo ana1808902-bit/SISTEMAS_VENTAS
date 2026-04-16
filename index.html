@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Sistema de Ventas</title>
+    <link rel="stylesheet" href="CSS/estilos.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+<div class="header">
+<h1>SISTEMA DE GESTION DE VENTAS </h1>
+<p>Panel Principal del Sistema</p>
+</div>
+<h2 class="tituloResumen"> Resumen del Sistema</h2>
+    
+    <div class="dashboard">
+
+        <div class="card">
+            <h3 id="totalClientes">0</h3>
+            <p>Clientes Registrados</p>
+        </div>
+
+        <div class="card">
+            <h3 id="totalProductos">0</h3>
+            <p>Productos Registrados</p>
+        </div>
+
+        <div class="card">
+            <h3 id="totalVentas">0</h3>
+            <p>Ventas Realizadas</p>
+        </div>
+
+        <div class="card">
+            <h3 id="totalDinero">$0</h3>
+            <p>Total Vendido</p>
+        </div>
+
+    </div>
+
+    <br>
+
+    <div class="menu">
+
+    <a href="clientes.html">
+        <button>GESTIONAR CLIENTES</button>
+    </a>
+    
+    <a href="productos.html">
+        <button>GESTIONAR PRODUCTOS</button>
+    </a>
+    
+    <a href="ventas.html">
+        <button>REGISTRAR VENTAS</button>
+    </a>
+
+    </div>
+
+    <script>
+
+        let clientes = JSON.parse(localStorage.getItem("clientes")) || [];
+        let productos = JSON.parse(localStorage.getItem("productos")) || [];
+        let ventas = JSON.parse(localStorage.getItem("ventas")) || [];
+
+        let totalDinero = 0 
+
+        ventas.forEach(function(v){
+        totalDinero += Number(v.total);
+        });
+
+        document.getElementById("totalClientes").textContent = "Total de Clientes:" + clientes.length; 
+        document.getElementById("totalProductos").textContent = "Total de Productos:" + productos.length;
+        document.getElementById("totalVentas").textContent = "Total de Ventas:" + ventas.length;
+
+        document.getElementById("totalDinero").textContent = "S/ " + totalDinero;
+
+    </script>
+
+    <script src="JS/dashboard.js"></script>
+
+</body>
+</html>
+

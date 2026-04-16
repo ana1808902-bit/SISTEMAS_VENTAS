@@ -1,0 +1,186 @@
+body{
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg,#1a0f2e,#3a0ca3,#7209b7,#b5179e);
+    min-height: 100vh;
+    margin: 0;
+    text-align: center;
+}
+
+h1{
+    color: white;
+}
+
+h2{
+    color: #f3d9ff;
+    font-size: 28px;
+    margin-top: 30px;
+    letter-spacing: 1px;
+}
+
+label{
+    font-weight: 600;
+    color: #e0aaff;
+    font-size: 14px;
+}
+
+form{
+    background: #1a1a2e;
+    padding: 25px;
+    margin: 30px auto;
+    width: 320px;
+    border-radius: 12px;
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+input select{
+    width: 90%;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 8px;
+    border: 1px solid #c77dff;
+    outline: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+/*CUANDO HAGA CLICK EN LOS CAMPOS APARECERA UN BRILLO LILA*/
+
+input:focus{
+    border: 1px solid #9d4edd;
+    box-shadow: 0px 0px 8px rgba(157, 78, 221, 0.5);
+}
+
+button{
+    background: linear-gradient(135deg,#7209b7,#9d4edd);
+    color: white;
+    border: none;
+    padding: 12px;
+    width: 250px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+td button{
+    background: #5a189a;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 6px;
+    border: none;
+    font-size: 13px;
+}
+
+td button:hover{
+    background: #7b2cbf;
+    transform: scale(1.05);
+    transition: 0.2s;
+}
+
+button:hover{
+    background: linear-gradient(135deg,#9d4edd,#c77dff);
+    transform: scale(1.05);
+}
+
+/*fondo oscuro, bordes redondeados, sobra*/
+
+table{
+    margin: 30px auto;
+    border-collapse: collapse;
+    width: 75%;
+    background: #1a1a2e;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+/*celdas: letras mas claras, las lineas combinen con el tema morado*/
+
+th,td{
+    padding: 12px;
+    border-bottom: 1px solid #3c096c;
+    color: #f1f1f1;
+}
+
+tr:hover{
+    background: #240046;
+    transition: 0.3s;
+}
+
+/*encabezado morado*/
+
+th{
+    background: #7b2cbf;
+    color: white;
+    font-size: 15px;
+    letter-spacing: 1px;
+}
+
+.dashboard{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.card{
+    background: linear-gradient(135deg,#240046,#3c096c);
+    color: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0px 10px 30px rgba(0,0,0,0.5);
+    width: 220px;
+    transition: transform 0.3s;
+}
+
+.card:hover{
+    transform: translateY(-8px);
+}
+.card h3{
+    font-size: 28px;
+    color:#e0aaff;
+
+}
+
+.card p{
+    color:#cdb4db;
+}
+
+.menu{
+    margin-top: 30px;
+}
+
+.menu button{
+    width: 250px;
+    margin: 10px;
+    font-size: 15px;
+}
+
+.header{
+    
+    background: linear-gradient(135deg,#7209b7,#9d4edd);
+    color: white;
+    padding: 40px;
+    border-radius: 15px;
+    margin: 30px;
+    box-shadow: 0px 8px 25px rgba(0,0,0,0.4);
+}
+
+.header h1{
+    margin: 0;
+    font-size: 32px;
+    letter-spacing: 1px;
+}
+
+.header p{
+    margin-top: 10px;
+    font-size: 16px;
+    opacity: 0.9;
+}
+
+.tituloResumen{
+    margin-top: 30px;
+    font-size: 24px;
+    color: #333;
+}

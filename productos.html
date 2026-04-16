@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <title>Registro de productos </title>
+    <link rel="stylesheet" href="CSS/estilos.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <h2> REGISTRAR PRODUCTOS </h2>
+
+    <form id="formProducto">
+
+        <input type="hidden" id="id_producto">
+
+        <label> Nombre Del Producto: </label><br>
+        <input type="text" id="nombreProducto"><br><br>
+
+        <label> Precio: </label><br>
+        <input type="number" id="precio"><br><br>
+
+        <label> Stock: </label><br>
+        <input type="number" id="stock"><br><br>
+
+        <button type="submit"> Guardar Producto</button>
+
+    </form>
+
+    <h2> LISTA DE PRODUCTOS </h2>
+    <input type="text" id="buscarProducto" placeholder="Buscar producto por nombre...">
+    <table border="1">
+        <thead>
+            <tr>
+                <th> Producto</th>
+                <th> Precio</th>
+                <th> Stock</th>
+                <th> Acciones </th>
+            </tr>
+        </thead>
+        <tbody id="tablaProductos">
+        </tbody>
+    </table>
+    <br>
+    <a href="index.html">Volver al menú </a>
+    <script src="JS/productos.js"></script>
+</body>
+</html>

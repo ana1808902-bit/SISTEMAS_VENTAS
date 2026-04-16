@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Registro de Clientes</title>
+    <link rel="stylesheet" href="CSS/estilos.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    
+    <h2> Registrar Cliente </h2>
+
+<form id="formCliente">
+
+    <input type="hidden" id="id_cliente" name="id">
+
+    <label>Nombre:</label><br>
+    <input type="text" id="nombre" name="nombre"><br><br>
+
+    <label>Teléfono:</label><br>
+    <input type="text" id="telefono" name="telefono"><br><br>
+
+    <label>Correo:</label><br>
+    <input type="email" id="correo" name="correo"><br><br>
+
+    <button type="submit">Guardar Cliente</button>
+
+</form>
+
+    <h2> Lista de Clientes </h2>
+    <br>
+    <input type="text" id="buscarCliente" placeholder="Buscar cliente por nombre...">
+
+
+    <table>
+    <thead>
+        <tr>
+            <th>Nombre</th>
+            <th>Teléfono</th>
+            <th>Correo</th>
+            <th>Acciones</th>
+            </tr>
+    </thead>
+    <tbody id="tablaClientes">
+
+    </tbody>
+
+    </table>
+
+    <br>
+
+    <a href="index.html"> Volver al menú </a>
+    <script src="JS/clientes.js"></script>
+
+
+</body>
+</html>
